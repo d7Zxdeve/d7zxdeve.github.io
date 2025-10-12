@@ -1,0 +1,361 @@
+[
+    {
+        "companyName": "EKIN Solutions.",
+        "city": "Sterling",
+        "state": "Virginia",
+        "startDate": "07/01/2022",
+        "endDate": null,
+        "role": "Applications Developer",
+        "clientDetails": [
+            {
+                "endClient": "Federal Aviation Administration",
+                "endClientCity": "Washington D.C.",
+                "endClientState": null,
+                "implementationPartner": "Karsun Solutions LLC., Herndon, VA",
+                "projects": [
+                    "Accident Incident Enforcement (AIE)",
+                    "Interagency Group on International Aviation (IGIA)",
+                    "Multi Factor Authentication (MFA)",
+                    "Technology Modernization Fund (TMF) - Phase 1",
+                    "Air Traffic Operations and Management System (ATOMS)",
+                    "Technology Modernization Fund (TMF) - Phase 2",
+                    "Medical Support Systems (MSS One Guide)",
+                    "Airman Certification and Information Systems (ACIS)",
+                    "Technology Modernization Fund (TMF) - Phase 3"
+                ],
+                "startDate": null,
+                "endDate": null,
+                "responsibilities": [
+                    "Worked on Application AIE with Angular 15, Java, Spring and String Boot to process the User Requests.",
+                    "Worked on IGIA with Angular 15, Alfresco, Java Spring and Spring Boot for the transaction of Request between different Departments/States",
+                    "Worked on MFA to migrate the legacy application that using Windows Authentication and Site Minder to Okta OIDC/SAML/CIAM Authnentication",
+                    "Worked on TMF Phase 1 Migrating multiple applications from Legacy Tech (Ruby on Grails) to Latest Tech (Angular 16 and Java) and Containerizing on Cloud",
+                    "Worked on ATOMS to build the Offline and Online Portals using Angular 16, Java, Spring and Spring Boot",
+                    "Worked on TMF Phase 2 Migrating multiple applications from Legacy Tech (Ruby on Grails) to Latest Tech (Angular 16 and Java) and Containerizing on Cloud",
+                    "Worked on MSS building Applicaiton with Angular 18, Java, Spring and Spring Boot and Containerizing on Cloud",
+                    "Worked on ACIS building Applicaiton with Angular 20, Java, Spring and Spring Boot and Containerizing on Cloud",
+                    "Working on TMF Phase 3 Migrating multiple JSF, Servelets applications to Latest Spring Boot and Containerizing on Cloud"
+                ],
+                "technologies": [
+                    "Angular 15/16/18/20",
+                    "Terraform",
+                    "Okta",
+                    "Alfresco",
+                    "Java",
+                    "Spring",
+                    "Spring Boot",
+                    "Hibernate",
+                    "Oracle",
+                    "PostgreSQL",
+                    "BitBucket",
+                    "Jira",
+                    "Aglie"
+                ]
+            }
+        ]
+    },
+    {
+        "companyName": "CommScope Technologies LLC.",
+        "city": "Ashburn",
+        "state": "Virginia",
+        "startDate": "10/01/2020",
+        "endDate": "07/01/2022",
+        "role": "Software Developer III",
+        "clientDetails": [
+            {
+                "projects": [
+                    "Spectrum Access System (SAS)"
+                ],
+                "startDate": null,
+                "endDate": null,
+                "responsibilities": [
+                    "Involved in complete Software Development Life Cycle (SDLC) Requirements gathering, Design, Implementation of product, Testing and Deployment.",
+                    "Developed number of reusable components/classes using Angular 7.0",
+                    "Worked on upgrading the application from Angular 7.0 to Angular 9.0.",
+                    "Worked extensively on Prime-NG modules to improve application performance.",
+                    "Worked on Jasmine/Karma to write automated test cases for Angular code.",
+                    "Worked with Java, Spring, Hibernate, REST Web Services to interact with other enterprise systems.",
+                    "Developed String Boot Restful webservices without Scalability and Redundancy issues.",
+                    "Worked on AWS (ECS, EC2 Instances) to deploy and test the application.",
+                    "Worked on Jenkins to create CI/CD Jobs while upgrading from VMs to Cloud.",
+                    "Worked on Junit to write automated test cases for Java code.",
+                    "Worked on number of Design Documents and POCs for upcoming features.",
+                    "Worked of User Group access and Parent and Child Relation throughout application.",
+                    "Worked along with Business Team to support customer technical issues.",
+                    "Served as Scrum Master for the team on a rotating basis."
+                ],
+                "technologies": [
+                    "Angular 7.0 & 9.0",
+                    "TypeScript",
+                    "Jasmine/Karma",
+                    "ES6",
+                    "AWS",
+                    "Spring",
+                    "Spring Boot",
+                    "Hibernate",
+                    "JDBC",
+                    "JPA",
+                    "RESTful",
+                    "Couchbase",
+                    "Postgres",
+                    "CloudWatch",
+                    "Postman",
+                    "Newman",
+                    "Jenkins",
+                    "Jira",
+                    "Git",
+                    "Agile"
+                ]
+            }
+        ]
+    },
+    {
+        "companyName": "Invincible Tech Systems Inc.",
+        "city": "Bentonville",
+        "state": "Arkansas",
+        "startDate": "05/01/2018",
+        "endDate": "10/01/2020",
+        "role": "Software Developer III",
+        "clientDetails": [
+            {
+                "endClient": "Nike Inc.",
+                "endClientCity": "Beaverton",
+                "endClientState": "Oregon",
+                "projects": ["Create"],
+                "startDate": "05/01/2018",
+                "endDate": "04/01/2019",
+                "responsibilities": [
+                    "Worked on improving the Legacy Code based on Angular JS Framework.",
+                    "Developed Custom reusable Angular 1.5 Components all over the application using Angular JS.",
+                    "Developed various functionalities such as Search, Filtering using Angular JS and JavaScript Framework.",
+                    "Worked on Alfresco Framework to crate User Profiles/Sites.",
+                    "Worked on User Access Groups to authorize the permissions handling through Alfresco.",
+                    "Used Bootstrap components of Angular UI like Collapse, Dropdown and Tabs to develop Dynamic responsive Web Application.",
+                    "Worked on a custom Node-Module to create our custom Angular UI Tree structure.",
+                    "Designed New webpages for the new version of the Application using JavaScript, HTML.",
+                    "Involved and worked on some BE Development using Spring Framework.",
+                    "Worked on Protractor to write end-to-end Test cases.",
+                    "Worked on Grunt to create AMP file of the Application.",
+                    "Used Apache Tomcat Server (Version: 7.0.69) to run the Application.",
+                    "Worked with Testing Team to create Automation Test Scripts in JavaScript.",
+                    "Worked on scripts for Insertion and Update and Delete the records in Maria DB."
+                ],
+                "technologies": [
+                    "Angular JS",
+                    "JavaScript",
+                    "Jasmine/Karma",
+                    "ES6",
+                    "Spring",
+                    "Spring Boot",
+                    "JDBC",
+                    "AWS",
+                    "New relic",
+                    "RESTful",
+                    "Lodash",
+                    "Postman",
+                    "Protractor",
+                    "Jira",
+                    "Bitbucket",
+                    "Agile"
+                ]
+            },
+            {
+                "endClient": "CommScope Technologies LLC.",
+                "endClientCity": "Ashburn",
+                "endClientState": "Virginia",
+                "projects": [
+                    "Spectrum Access System (SAS)"
+                ],
+                "startDate": "04/01/2019",
+                "endDate": "10/01/2020",
+                "responsibilities": [
+                    "Involved in complete Software Development Life Cycle (SDLC) Requirements gathering, Design, Implementation of product, Testing and Deployment.",
+                    "Developed number of reusable components/classes using Angular 7.0",
+                    "Worked on upgrading the application from Angular 7.0 to Angular 9.0.",
+                    "Worked extensively on Prime-NG modules to improve application performance.",
+                    "Worked on Jasmine/Karma to write automated test cases for Angular code.",
+                    "Worked with Java, Spring, Hibernate, REST Web Services to interact with other enterprise systems.",
+                    "Developed String Boot Restful webservices without Scalability and Redundancy issues.",
+                    "Worked on AWS (ECS, EC2 Instances) to deploy and test the application.",
+                    "Worked on Jenkins to create CI/CD Jobs while upgrading from VMs to Cloud.",
+                    "Worked on Junit to write automated test cases for Java code.",
+                    "Worked on number of Design Documents and POCs for upcoming features.",
+                    "Worked of User Group access and Parent and Child Relation throughout application.",
+                    "Worked along with Business Team to support customer technical issues."
+                ],
+                "technologies": [
+                    "Angular 7.0 & 9.0",
+                    "TypeScript",
+                    "Jasmine/Karma",
+                    "ES6",
+                    "AWS",
+                    "Spring",
+                    "Spring Boot",
+                    "Hibernate",
+                    "JDBC",
+                    "JPA",
+                    "RESTful",
+                    "Couchbase",
+                    "Postgres",
+                    "CloudWatch",
+                    "Postman",
+                    "Newman",
+                    "Jenkins",
+                    "Jira",
+                    "Git",
+                    "Agile"
+                ]
+            }
+        ]
+    },
+    {
+        "companyName": "Federal Soft Systems Inc.",
+        "city": "Bentonville",
+        "state": "Arkansas",
+        "startDate": "11/01/2017",
+        "endDate": "05/01/2018",
+        "role": "Software Engineer",
+        "clientDetails": [
+            {
+                "endClient": null,
+                "endClientCity": null,
+                "endClientState": null,
+                "projects": [],
+                "startDate": null,
+                "endDate": null,
+                "responsibilities": [
+                    "Developed Single Page Application using AngularJS.",
+                    "Involved in development of Middle Layer Business Methods, which incorporated the core Business Functionality.",
+                    "Developed user management screens using AngularJS business components.",
+                    "Actively involved in designing and implementing Business Delegate, Data Access Object.",
+                    "Implemented the Angular MVVC and Two-Way data binding.",
+                    "Developed reusable custom directives using AngularJS using transude, restrict, event handlers and templating.",
+                    "Worked on Rest API calls and integrated with UI.",
+                    "Utilized interactive data binding, filters and animation events using Angular JS.",
+                    "Extensively worked to testing the UI with unit tests by using Jasmine/Karma."
+                ],
+                "technologies": [
+                    "Angular JS",
+                    "JavaScript",
+                    "Jasmine/Karma",
+                    "HTML5",
+                    "CSS",
+                    "SCSS",
+                    "ES6",
+                    "AWS",
+                    "Lodash",
+                    "Jira",
+                    "Git",
+                    "Agile"
+                ]
+            }
+        ]
+    },
+    {
+        "companyName": "Tymon Global",
+        "city": "Plano",
+        "state": "Texas",
+        "startDate": "11/01/2016",
+        "endDate": "11/01/2017",
+        "role": "Software Developer",
+        "clientDetails": [
+            {
+                "endClient": "Office of Head Start (OHS)",
+                "endClientCity": "Washington D.C.",
+                "endClientState": "",
+                "implementationPartner": "QSSI (Quality Software Systems Inc), Columbia, Maryland",
+                "projects": [
+                    "Aligned Monitoring Systems (AMS)"
+                ],
+                "startDate": null,
+                "endDate": null,
+                "responsibilities": [
+                    "Involved in designing Application based on React Framework.",
+                    "Involved in building stable React Components and stand-alone functions to be added to any future pages.",
+                    "Worked on React JS Virtual Dom and React views, rendering using components which contains additional components called custom HTML tags.",
+                    "Designed Back-end functionalities using Spring and Hibernate.",
+                    "Developed robust form management system with complete CRUD capabilities in React Native, Redux.",
+                    "Used React-Router to turn application into Single Page Application.",
+                    "Involved in the BPM Workflow creation to maintain the working process.",
+                    "Used React -Autocomplete for creating Google map’s location search on the webpage.",
+                    "Involved in the MySQL setup to capture the Workflow Activities.",
+                    "Used React-JS for tinplating for faster compilation and developing reusable components.",
+                    "Involved in Data Migration from MySQL to NoSQL.",
+                    "Responsible for React UI and architecture. Building components library, including Tree, Slide-View, and Table Grid.",
+                    "Implemented mock services in NodeJS with the help of modules using ExpressJS.",
+                    "Designed and implemented APIs to support mobile applications.",
+                    "Used web services like REST to publish and consume different services which makes the code reusable."
+                ],
+                "technologies": [
+                    "React JS",
+                    "Node JS",
+                    "Express JS",
+                    "Java",
+                    "Spring",
+                    "Hibernate",
+                    "Enkito Server",
+                    "Prostgres",
+                    "MongoDB",
+                    "AWS",
+                    "SNS",
+                    "SQS",
+                    "Junit",
+                    "Jest/Enzyme",
+                    "Jira",
+                    "Git",
+                    "Agile"
+                ]
+            }
+        ]
+    },
+    {
+        "companyName": "United IT Solutions Inc.",
+        "city": "Irving",
+        "state": "Texas",
+        "startDate": "05/01/2016",
+        "endDate": "11/01/2016",
+        "role": "Software Engineer",
+        "clientDetails": [
+            {
+                "endClient": null,
+                "endClientCity": null,
+                "endClientState": null,
+                "projects": [],
+                "startDate": null,
+                "endDate": null,
+                "responsibilities": [
+                    "Involved in developing the application using Java/J2EE platform and implemented the MVC structure using Struts.",
+                    "Responsible to enhance the Portal UI using HTML, Java Script, JSON, JSP, Java, Angular JS, CSS as per the requirements and providing Server-side Bean Validation Framework.",
+                    "Used Spring Core Annotations for Dependency Injection.",
+                    "Used Hibernate as Persistence framework mapping the ORM objects to table using Hibernate annotations.",
+                    "Used Axis to implement Web Services for integration of different systems.",
+                    "Developed Web services component using JSON, WSDL, and SOAP with DOM parser to transfer and transform data between applications.",
+                    "Designed and developed business components using Session and Entity Beans in EJB.",
+                    "Used SOAP UI for testing the Web services by sending a SOAP request.",
+                    "Used AJAX framework for server communication and seamless user experience.",
+                    "Responsible to write the different service classes and utility API which will be used across the framework.",
+                    "Used client-side Java scripting, JQuery for designing Tabs and Dialog Box.",
+                    "Used JUnit for the unit testing of various modules."
+                ],
+                "technologies": [
+                    "Java",
+                    "J2EE",
+                    "JSP",
+                    "Spring",
+                    "Hibernate",
+                    "Custom Tags",
+                    "JMS",
+                    "Java Beans",
+                    "EJB3",
+                    "IBM MQ Series",
+                    "Ajax",
+                    "JUnit",
+                    "JSON",
+                    "UML",
+                    "Angular JS",
+                    "JQuery"
+                ]
+            }
+        ]
+    }
+]

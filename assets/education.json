@@ -1,0 +1,35 @@
+[
+    {
+        "description": "A highly motivated and results-oriented graduate with a <strong>Master's in IT Management</strong> from <strong>Campbellsville University</strong>, specializing in IT Management and Disaster Recovery. Graduated with honors, demonstrating a commitment to academic excellence and a deep understanding of IT infrastructure, risk management, and business continuity planning. Equipped with the skills and knowledge to manage IT projects, optimize technology systems, and lead disaster recovery initiatives effectively. Passionate about leveraging technology to solve complex business challenges and ensure organizational resilience.",
+        "universityName": "Campbellsville University",
+        "universityCity": "Campbellsville",
+        "universityState": "Kentucky",
+        "courseName": "Masters in IT Management",
+        "startDate": "2017-05-01T00:00:00",
+        "endDate": "2019-04-30T00:00:00"
+    }, {
+        "description": "A dedicated and results-driven computer science professional with a <strong>Master’s in Computer Science</strong>, specializing in <strong>Web Development</strong>, from <strong>Northwestern Polytechnic University</strong>. Demonstrated proficiency in designing, developing, and deploying dynamic web applications using a range of modern technologies including HTML, CSS, JavaScript, React, Node.js, and more. Adept at problem-solving and optimizing user experience through responsive, efficient, and scalable web solutions. Passionate about leveraging technical expertise to drive innovation and deliver high-quality, user-centric web applications. Eager to contribute strong technical skills and fresh perspectives to a challenging role in the tech industry.",
+        "universityName": "Northwestern Polytechnic University",
+        "universityCity": "Fremont",
+        "universityState": "California",
+        "courseName": "Master in Computer Science",
+        "startDate": "2015-01-01T00:00:00",
+        "endDate": "2016-04-30T00:00:00"
+    }, {
+        "description": "A dedicated and motivated <strong>Computer Science & Engineering</strong> graduate from <strong>Paladugu Parvathi Devi College of Engineering & Technology</strong>, with a strong academic foundation in computer systems, programming, software development, and problem-solving. Demonstrated ability to quickly adapt to new technologies and environments, with a keen interest in software development, data analysis, and system design. Possesses hands-on experience with a variety of programming languages, tools, and frameworks, and has a solid understanding of algorithms, data structures, and computer networks. Eager to apply theoretical knowledge in a practical, real-world setting and contribute to innovative projects that drive technological advancement.",
+        "universityName": "Jawaharlal Nehru Technological University",
+        "universityCity": "Kakinada",
+        "universityState": "Andhra Pradesh",
+        "courseName": "Bachelors in Computer Science & Engineering",
+        "startDate": "2010-06-01T00:00:00",
+        "endDate": "2013-04-30T00:00:00"
+    }, {
+        "description": "A dedicated and results-driven student with a <strong>Diploma in Computers</strong> from <strong>VKR & VNB Polytechnic College</strong>, graduating with honors. Skilled in programming, software development, and system analysis with a strong foundation in computer science principles. Demonstrated excellence in both theoretical understanding and practical application of computer technologies. Passionate about exploring innovative solutions in the tech field and eager to contribute to dynamic, growth-oriented teams.",
+        "universityName": "State Board of Technical Education",
+        "universityCity": "Hyderabad",
+        "universityState": "Telangana",
+        "courseName": "Diploma in Computers",
+        "startDate": "2007-06-01T00:00:00",
+        "endDate": "2010-04-30T00:00:00"
+    }
+]

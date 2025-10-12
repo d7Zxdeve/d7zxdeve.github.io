@@ -1,0 +1,121 @@
+[
+    {
+        "zone": "HTML",
+        "items": [
+            {
+                "name": "HTML5",
+                "image": ""
+            }, {
+                "name": "JSX",
+                "image": ""
+            }
+        ]
+    }, {
+        "zone": "CSS",
+        "items": [
+            {
+                "name": "CSS3",
+                "image": ""
+            }, {
+                "name": "SASS",
+                "image": ""
+            }, {
+                "name": "Bootstrap",
+                "image": ""
+            }
+        ]
+    }, {
+        "zone": "JavaScript",
+        "items": [
+            {
+                "name": "React",
+                "image": ""
+            }, {
+                "name": "JavaScript",
+                "image": ""
+            }, {
+                "name": "jQuery",
+                "image": ""
+            }, {
+                "name": "Angular",
+                "image": ""
+            }, {
+                "name": "Node",
+                "image": ""
+            }
+        ]
+    }, {
+        "zone": "TypeScript",
+        "items": [
+            {
+                "name": "React",
+                "image": ""
+            }, {
+                "name": "Angular",
+                "image": ""
+            }
+        ]
+    }, {
+        "zone": "Back-End",
+        "items": [
+            {
+                "name": "Spring",
+                "image": ""
+            }, {
+                "name": "Java",
+                "image": ""
+            }, {
+                "name": "PostgreSQL",
+                "image": ""
+            }, {
+                "name": "MongoDB",
+                "image": ""
+            }
+        ]
+    }, {
+        "zone": "Build Tools",
+        "items": [
+            {
+                "name": "Webpack",
+                "image": ""
+            }, {
+                "name": "Gulp",
+                "image": ""
+            }, {
+                "name": "Grunt",
+                "image": ""
+            }, {
+                "name": "Docker",
+                "image": ""
+            }
+        ]
+    }, {
+        "zone": "Test Frameworks",
+        "items": [
+            {
+                "name": "Jasmine / Karma",
+                "image": ""
+            }, {
+                "name": "Mocha / Chai",
+                "image": ""
+            }, {
+                "name": "JUnit",
+                "image": ""
+            }
+        ]
+    }, {
+        "zone": "Other",
+        "items": [
+            {
+                "name": "Github",
+                "image": ""
+            }, {
+                "name": "Heroku",
+                "image": ""
+            }, {
+                "name": "Preforce",
+                "image": ""
+            }
+        ]
+    }
+]
